@@ -1,0 +1,10 @@
+https://www.kaggle.com/code/furkannakdagg/data-preparation-tutorial-with-diabetes-dataset#3.-Pre-processing-(Solve-Outliers-and-Missing-Values)
+
+FINIRE:
+-FINITA LA DATA PREPARATION utilizzare la PCA
+-provare a visualizzare la varianza explained come dice il sito del segnalibro
+provando a sostituire il dataframe con per esempio ....values
+X = airport_pca_data.iloc[:, 1:].values
+
+poi provare a vedere come vengono visualizzate le quantità come nell' esempio
+
